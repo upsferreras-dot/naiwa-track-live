@@ -1,0 +1,13 @@
+node_modules
+dist
+dist-server
+.env
+*.log
+tests/e2e/screenshots/*.tmp
+.DS_Store
+Thumbs.db
+Art/Inbox/
+Art/Blender/previews/
+Art/Blender/*.blend
+Art/Blender/*.blend1
+Art/Blender/*_backup.glb

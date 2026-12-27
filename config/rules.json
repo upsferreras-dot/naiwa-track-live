@@ -1,0 +1,133 @@
+{
+  "roundDurationSec": 120,
+  "maxActiveRunners": 36,
+  "maxWaitingQueue": 60,
+  "maxEggs": 80,
+  "join": {
+    "allowCommentKeywords": ["加入", "加入跑步", "上场"],
+    "allowLike": true,
+    "allowFansclub": true
+  },
+  "eggRain": {
+    "commentKeywords": ["666", "下蛋", "奶蛋"],
+    "eggsPerTrigger": 4,
+    "batchWindowMs": 250,
+    "maxPerBatch": 12
+  },
+  "gifts": {
+    "heart": {
+      "label": "小心心",
+      "diamonds": 1,
+      "action": "sprint",
+      "clip": "run",
+      "timeScale": 1.45,
+      "durationSec": 1.45,
+      "alsoChangeSkin": false
+    },
+    "ticket": {
+      "label": "人气票",
+      "diamonds": 1,
+      "action": "sprint",
+      "clip": "run",
+      "timeScale": 1.45,
+      "durationSec": 1.45
+    },
+    "beer": {
+      "label": "大啤酒",
+      "diamonds": 2,
+      "action": "laugh_single",
+      "clip": "laugh",
+      "timeScale": 1.0,
+      "durationSec": 2.0
+    },
+    "lollipop": {
+      "label": "棒棒糖",
+      "diamonds": 9,
+      "action": "palm_fist_single",
+      "clip": "palm_fist",
+      "timeScale": 1.0,
+      "durationSec": 2.67
+    },
+    "flower": {
+      "label": "鲜花",
+      "diamonds": 10,
+      "action": "laugh_team",
+      "clip": "laugh",
+      "timeScale": 1.0,
+      "durationSec": 3.0
+    }
+  },
+  "queue": {
+    "singleActionConcurrency": 1,
+    "singleLaughConcurrency": 1,
+    "singlePalmFistConcurrency": 1,
+    "sprintConcurrency": 3,
+    "maxQueueDepth": 200,
+    "maxWaitSec": 90,
+    "teamExtendCapSec": 15,
+    "singleCooldownMs": 150
+  },
+  "defaults": {
+    "hatEnabled": true,
+    "audioEnabled": true,
+    "weather": "rainy",
+    "cameraMode": "auto",
+    "quality": "balanced",
+    "seedDemoRunners": 12,
+    "basePose": "run",
+    "bgmVolume": 0.7,
+    "modelUrl": "/models/naiwa_v9.glb?v=9"
+  },
+  "bgm": {
+    "volume": 0.7,
+    "fadeMs": 220,
+    "duckAmbientRatio": 0.25,
+    "defaultUrl": "/audio/bgm/default_track.mp3",
+    "byAction": {
+      "idle": null,
+      "walk": null,
+      "run": null,
+      "stifle": null,
+      "laugh": "/audio/bgm/laugh.mp3",
+      "palm_fist": "/audio/bgm/palm_fist.mp3",
+      "stumble": null
+    },
+    "byGift": {
+      "heart": null,
+      "ticket": null,
+      "beer": null,
+      "lollipop": null,
+      "flower": null
+    }
+  },
+  "skins": [
+    {
+      "id": "naiwa_default",
+      "label": "经典奶蛙",
+      "description": "雨夜田径场标准训练装",
+      "accentHex": "#6ee7b7",
+      "modelUrl": null
+    },
+    {
+      "id": "naiwa_muscle",
+      "label": "铁血猛蛙",
+      "description": "高对比力量感轮廓与红色训练带",
+      "accentHex": "#fb7185",
+      "modelUrl": null
+    },
+    {
+      "id": "naiwa_cute",
+      "label": "萌系奶蛙",
+      "description": "奶油暖黄高光与粉嫩腮红配色",
+      "accentHex": "#fcd34d",
+      "modelUrl": null
+    },
+    {
+      "id": "naiwa_masked",
+      "label": "夜行蒙面蛙",
+      "description": "战术护目镜与暗夜冷蓝反光条",
+      "accentHex": "#38bdf8",
+      "modelUrl": null
+    }
+  ]
+}

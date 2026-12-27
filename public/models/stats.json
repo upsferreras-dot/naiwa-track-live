@@ -1,0 +1,1285 @@
+{
+  "sourceModel": "NaiwaFrog_3D_OpenSource/models/奶蛙.glb (lanlanyangyang, 第九版)",
+  "modelFile": "naiwa_v9.glb",
+  "license": "CC BY-NC 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-nc/4.0/legalcode",
+  "licenseNote": "Non-commercial community fan work under CC BY-NC 4.0 by lanlanyangyang. Character rights remain with their respective owners.",
+  "facing": "+Z",
+  "needsFlipY180": false,
+  "scaleToTargetHeight": 0.87010566,
+  "targetHeight": 1.4,
+  "groundOffsetY": -0.006,
+  "scaledGroundOffsetY": -0.005221,
+  "tris": 103262,
+  "headAnchorY": 1.356,
+  "headAnchor": {
+    "x": 0,
+    "y": 1.356,
+    "z": 0.033
+  },
+  "naiwaV9": {
+    "file": "naiwa_v9.glb",
+    "sourceFile": "NaiwaFrog_3D_OpenSource/models/奶蛙.glb",
+    "bytes": 16312496,
+    "sha256": "60ACA0C07F809A04FF40B1FC3E62DC50FD52065565776691C7FB3E2B9F49BE6C",
+    "generator": "Khronos glTF Blender I/O v5.2.41",
+    "gltfVersion": "2.0",
+    "losslessOriginal": true,
+    "calibratedNormalsPreserved": true,
+    "decimationNote": "Kept lossless original v9 GLB (no Blender decimation) to preserve all 35 morph targets, calibrated v9 normals, and blush blend layer integrity.",
+    "tris": 103262,
+    "totalTris": 103262,
+    "totalVerts": 53133,
+    "jointCount": 21,
+    "skinName": "奶蛙动作",
+    "meshName": "奶蛙 · 连体蒙皮",
+    "morphTargetCount": 35,
+    "morphTargetNames": [
+      "Laugh",
+      "Stifle",
+      "Blink",
+      "TailTuck",
+      "LaughSquint",
+      "BlushEase",
+      "PalmFist",
+      "LaughAxilla",
+      "PalmElbow",
+      "WalkHipL",
+      "WalkHipR",
+      "RunJoint0",
+      "RunJoint1",
+      "RunJoint2",
+      "RunJoint3",
+      "RunJoint4",
+      "RunJoint5",
+      "RunJoint6",
+      "RunJoint7",
+      "RunJoint8",
+      "RunJoint9",
+      "RunJoint10",
+      "RunJoint11",
+      "EyeLookLeft",
+      "EyeLookRight",
+      "EyeLookUp",
+      "EyeLookDown",
+      "EyeLookLeftUp",
+      "EyeLookLeftDown",
+      "EyeLookRightUp",
+      "EyeLookRightDown",
+      "PalmRadiusHold",
+      "LaughArmSmoothUp",
+      "LaughArmSmooth",
+      "LaughArmSmoothDown"
+    ],
+    "facing": "+Z",
+    "needsFlipY180": false,
+    "facingCheck": {
+      "eyesZ_raw": [
+        0.1422,
+        0.2167
+      ],
+      "pupilsAndMouthZ_raw": [
+        0.1684,
+        0.2222
+      ],
+      "blushPrim1Avg_raw": [
+        0,
+        1.455,
+        0.1561
+      ],
+      "tailTipZ_raw": [
+        -0.4239,
+        -0.4023
+      ],
+      "feetToesZ_raw": [
+        -0.085,
+        0.195
+      ],
+      "armL_worldX": 0.263,
+      "armR_worldX": -0.263,
+      "verifiedWithBlender53Renders": true
+    },
+    "rawBounds": {
+      "min": [
+        -0.62436,
+        0.006,
+        -0.42395
+      ],
+      "max": [
+        0.62436,
+        1.615,
+        0.33983
+      ],
+      "size": [
+        1.24872,
+        1.609,
+        0.76378
+      ]
+    },
+    "scaledBounds": {
+      "min": [
+        -0.54326,
+        0,
+        -0.36888
+      ],
+      "max": [
+        0.54326,
+        1.4,
+        0.29569
+      ],
+      "size": [
+        1.08652,
+        1.4,
+        0.66457
+      ]
+    },
+    "targetHeight": 1.4,
+    "scaleToTargetHeight": 0.87010566,
+    "scaleToHeight140": 0.87010566,
+    "groundOffsetY": -0.006,
+    "scaledGroundOffsetY": -0.005221,
+    "headInfo": {
+      "eyeTopY_scaled": 1.3469,
+      "eyeFrontZ_scaled": 0.1886,
+      "headTopY_scaled": 1.4,
+      "headAnchorY": 1.356,
+      "headAnchor": {
+        "x": 0,
+        "y": 1.356,
+        "z": 0.033
+      },
+      "crownSpanX_atAnchor_scaled": 0.23,
+      "crownSpanZ_atAnchor_scaled": 0.228,
+      "crownCenterZ_atAnchor_scaled": 0.034,
+      "hatFitClearanceAboveEyesMeters": 0.0091,
+      "hatScaleInScaledSpace": 1,
+      "headBoneName": "head",
+      "headBoneNodeIndex": 12,
+      "headBoneWorldRest_raw": [
+        0,
+        1.292,
+        0.025
+      ],
+      "headBoneWorldRest_scaled": [
+        0,
+        1.118956,
+        0.021753
+      ],
+      "headBoneBasisNote": "Inherits hips rotation [-0.7071, 0, 0, 0.7071] (-90 deg X): bone local +X = world +X, +Y = world -Z (back), +Z = world +Y (up).",
+      "headBoneAttachment": {
+        "localPositionUnscaled": {
+          "x": 0,
+          "y": -0.012926,
+          "z": 0.272431
+        },
+        "localRotationEulerXYZRad": [
+          1.570796,
+          0,
+          0
+        ],
+        "localScaleToPreserveWorldSize": 1.149286
+      },
+      "feetSpanX_scaled": [
+        -0.241,
+        0.241
+      ],
+      "feetSpanZ_scaled": [
+        -0.0035,
+        0.1451
+      ]
+    },
+    "materials": [
+      {
+        "index": 0,
+        "name": "奶蛙 · 原片配色",
+        "alphaMode": "OPAQUE",
+        "doubleSided": true,
+        "metallicFactor": 0,
+        "roughnessFactor": 0.59
+      },
+      {
+        "index": 1,
+        "name": "奶蛙 · 憋笑红晕",
+        "alphaMode": "BLEND",
+        "doubleSided": true,
+        "metallicFactor": 0,
+        "roughnessFactor": 0.59
+      }
+    ],
+    "primitives": [
+      {
+        "primitiveIndex": 0,
+        "materialIndex": 0,
+        "materialName": "奶蛙 · 原片配色",
+        "verts": 51677,
+        "tris": 100466,
+        "morphTargets": 35,
+        "color0": {
+          "type": "VEC4",
+          "componentType": 5123,
+          "componentTypeName": "UNSIGNED_SHORT",
+          "normalized": true,
+          "count": 51677
+        },
+        "attrs": [
+          "POSITION",
+          "NORMAL",
+          "TEXCOORD_0",
+          "COLOR_0",
+          "JOINTS_0",
+          "WEIGHTS_0"
+        ]
+      },
+      {
+        "primitiveIndex": 1,
+        "materialIndex": 1,
+        "materialName": "奶蛙 · 憋笑红晕",
+        "verts": 1456,
+        "tris": 2796,
+        "morphTargets": 35,
+        "color0": {
+          "type": "VEC4",
+          "componentType": 5123,
+          "componentTypeName": "UNSIGNED_SHORT",
+          "normalized": true,
+          "count": 1456
+        },
+        "attrs": [
+          "POSITION",
+          "NORMAL",
+          "TEXCOORD_0",
+          "COLOR_0",
+          "JOINTS_0",
+          "WEIGHTS_0"
+        ]
+      }
+    ],
+    "clips": {
+      "idle": {
+        "durationSec": 3,
+        "channels": 64,
+        "samplers": 64
+      },
+      "laugh": {
+        "durationSec": 14,
+        "channels": 64,
+        "samplers": 64
+      },
+      "palm_fist": {
+        "durationSec": 2.66667,
+        "channels": 64,
+        "samplers": 64
+      },
+      "run": {
+        "durationSec": 0.5,
+        "channels": 64,
+        "samplers": 64
+      },
+      "stifle": {
+        "durationSec": 2.66667,
+        "channels": 64,
+        "samplers": 64
+      },
+      "stumble": {
+        "durationSec": 5.375,
+        "channels": 64,
+        "samplers": 64
+      },
+      "walk": {
+        "durationSec": 1,
+        "channels": 64,
+        "samplers": 64
+      }
+    }
+  },
+  "naiwa": {
+    "source": {
+      "file": "naiwa-refined.glb",
+      "bytes": 4802508,
+      "copyright": "Learning and practice, non-commercial use only. Character rights remain with their respective owners.",
+      "generator": "Khronos glTF Blender I/O v5.2.40",
+      "totalTris": 143650,
+      "bounds": {
+        "min": [
+          -1.48457,
+          0.01848,
+          -1.26469
+        ],
+        "max": [
+          1.48506,
+          5.03505,
+          1.36883
+        ],
+        "size": [
+          2.96962,
+          5.01658,
+          2.63351
+        ]
+      },
+      "nodes": [
+        {
+          "name": "Eye.L",
+          "hasMesh": true,
+          "children": null,
+          "translation": null,
+          "rotation": null,
+          "scale": null
+        },
+        {
+          "name": "Eye.R",
+          "hasMesh": true,
+          "children": null,
+          "translation": null,
+          "rotation": null,
+          "scale": null
+        },
+        {
+          "name": "Naiwa_Body",
+          "hasMesh": true,
+          "children": null,
+          "translation": null,
+          "rotation": null,
+          "scale": null
+        },
+        {
+          "name": "Pupil.L",
+          "hasMesh": true,
+          "children": null,
+          "translation": null,
+          "rotation": null,
+          "scale": null
+        },
+        {
+          "name": "Pupil.R",
+          "hasMesh": true,
+          "children": null,
+          "translation": null,
+          "rotation": null,
+          "scale": null
+        },
+        {
+          "name": "Static_Model",
+          "hasMesh": false,
+          "children": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "translation": null,
+          "rotation": [
+            0,
+            -0.4259394705295563,
+            0,
+            0.9047516584396362
+          ],
+          "scale": null
+        }
+      ],
+      "meshes": [
+        {
+          "name": "Eye.L",
+          "tris": 6144,
+          "min": [
+            -0.37995,
+            4.63109,
+            0.51459
+          ],
+          "max": [
+            -0.15885,
+            4.86954,
+            0.71637
+          ],
+          "center": [
+            -0.2694,
+            4.75032,
+            0.61548
+          ],
+          "primitives": [
+            {
+              "primitiveIndex": 0,
+              "attrs": [
+                "POSITION",
+                "NORMAL",
+                "COLOR_0"
+              ],
+              "verts": 3168,
+              "tris": 6144,
+              "morphTargets": 0,
+              "color0": {
+                "type": "VEC3",
+                "componentType": 5126,
+                "normalized": false,
+                "count": 3168
+              },
+              "material": {
+                "name": "Olive irises",
+                "baseColorFactor": null,
+                "metallicFactor": 0,
+                "roughnessFactor": 0.3799999952316284
+              }
+            }
+          ]
+        },
+        {
+          "name": "Eye.R",
+          "tris": 6144,
+          "min": [
+            0.1299,
+            4.63109,
+            0.53893
+          ],
+          "max": [
+            0.35695,
+            4.86954,
+            0.73405
+          ],
+          "center": [
+            0.24342,
+            4.75032,
+            0.63649
+          ],
+          "primitives": [
+            {
+              "primitiveIndex": 0,
+              "attrs": [
+                "POSITION",
+                "NORMAL",
+                "COLOR_0"
+              ],
+              "verts": 3168,
+              "tris": 6144,
+              "morphTargets": 0,
+              "color0": {
+                "type": "VEC3",
+                "componentType": 5126,
+                "normalized": false,
+                "count": 3168
+              },
+              "material": {
+                "name": "Olive irises",
+                "baseColorFactor": null,
+                "metallicFactor": 0,
+                "roughnessFactor": 0.3799999952316284
+              }
+            }
+          ]
+        },
+        {
+          "name": "Naiwa_Body",
+          "tris": 128802,
+          "min": [
+            -1.48457,
+            0.01848,
+            -1.26469
+          ],
+          "max": [
+            1.48506,
+            5.03505,
+            1.36883
+          ],
+          "center": [
+            0.00025,
+            2.52676,
+            0.05207
+          ],
+          "primitives": [
+            {
+              "primitiveIndex": 0,
+              "attrs": [
+                "POSITION",
+                "NORMAL",
+                "TEXCOORD_0",
+                "COLOR_0"
+              ],
+              "verts": 64086,
+              "tris": 128002,
+              "morphTargets": 1,
+              "color0": {
+                "type": "VEC3",
+                "componentType": 5126,
+                "normalized": false,
+                "count": 64086
+              },
+              "material": {
+                "name": "Naiwa golden skin",
+                "baseColorFactor": null,
+                "metallicFactor": 0,
+                "roughnessFactor": 0.6399999856948853
+              }
+            },
+            {
+              "primitiveIndex": 1,
+              "attrs": [
+                "POSITION",
+                "NORMAL",
+                "TEXCOORD_0",
+                "COLOR_0"
+              ],
+              "verts": 582,
+              "tris": 800,
+              "morphTargets": 1,
+              "color0": {
+                "type": "VEC3",
+                "componentType": 5126,
+                "normalized": false,
+                "count": 582
+              },
+              "material": {
+                "name": "Mouth cavity",
+                "baseColorFactor": [
+                  0.009721217676997185,
+                  0.002124688820913434,
+                  0.0015176349552348256,
+                  1
+                ],
+                "metallicFactor": 0,
+                "roughnessFactor": 0.8999999761581421
+              }
+            }
+          ]
+        },
+        {
+          "name": "Pupil.L",
+          "tris": 1280,
+          "min": [
+            -0.36108,
+            4.7045,
+            0.62023
+          ],
+          "max": [
+            -0.25596,
+            4.82696,
+            0.70847
+          ],
+          "center": [
+            -0.30852,
+            4.76573,
+            0.66435
+          ],
+          "primitives": [
+            {
+              "primitiveIndex": 0,
+              "attrs": [
+                "POSITION",
+                "NORMAL"
+              ],
+              "verts": 704,
+              "tris": 1280,
+              "morphTargets": 2,
+              "color0": null,
+              "material": {
+                "name": "Deep green pupils",
+                "baseColorFactor": [
+                  0.0009105809731408954,
+                  0.0027317428030073643,
+                  0.0009105809731408954,
+                  1
+                ],
+                "metallicFactor": 0,
+                "roughnessFactor": 0.3199999928474426
+              }
+            }
+          ]
+        },
+        {
+          "name": "Pupil.R",
+          "tris": 1280,
+          "min": [
+            0.22373,
+            4.7045,
+            0.64719
+          ],
+          "max": [
+            0.33382,
+            4.82696,
+            0.7291
+          ],
+          "center": [
+            0.27877,
+            4.76573,
+            0.68815
+          ],
+          "primitives": [
+            {
+              "primitiveIndex": 0,
+              "attrs": [
+                "POSITION",
+                "NORMAL"
+              ],
+              "verts": 704,
+              "tris": 1280,
+              "morphTargets": 2,
+              "color0": null,
+              "material": {
+                "name": "Deep green pupils",
+                "baseColorFactor": [
+                  0.0009105809731408954,
+                  0.0027317428030073643,
+                  0.0009105809731408954,
+                  1
+                ],
+                "metallicFactor": 0,
+                "roughnessFactor": 0.3199999928474426
+              }
+            }
+          ]
+        }
+      ]
+    },
+    "exported": {
+      "file": "naiwa_base.glb",
+      "bytes": 353928,
+      "copyright": "Learning and practice, non-commercial use only. Character rights remain with their respective owners.",
+      "generator": "Khronos glTF Blender I/O v5.3.43",
+      "totalTris": 12137,
+      "bounds": {
+        "min": [
+          -0.4142,
+          0,
+          -0.3699
+        ],
+        "max": [
+          0.41416,
+          1.40053,
+          0.36951
+        ],
+        "size": [
+          0.82836,
+          1.40053,
+          0.73941
+        ]
+      },
+      "nodes": [
+        {
+          "name": "Eye.L",
+          "hasMesh": true,
+          "children": null,
+          "translation": null,
+          "rotation": null,
+          "scale": null
+        },
+        {
+          "name": "Eye.R",
+          "hasMesh": true,
+          "children": null,
+          "translation": null,
+          "rotation": null,
+          "scale": null
+        },
+        {
+          "name": "Naiwa_Body",
+          "hasMesh": true,
+          "children": null,
+          "translation": null,
+          "rotation": null,
+          "scale": null
+        },
+        {
+          "name": "Pupil.L",
+          "hasMesh": true,
+          "children": null,
+          "translation": null,
+          "rotation": null,
+          "scale": null
+        },
+        {
+          "name": "Pupil.R",
+          "hasMesh": true,
+          "children": null,
+          "translation": null,
+          "rotation": null,
+          "scale": null
+        }
+      ],
+      "meshes": [
+        {
+          "name": "Eye.L",
+          "tris": 620,
+          "min": [
+            -0.10863,
+            1.2868,
+            0.13205
+          ],
+          "max": [
+            -0.0452,
+            1.35504,
+            0.18556
+          ],
+          "center": [
+            -0.07692,
+            1.32092,
+            0.15881
+          ],
+          "primitives": [
+            {
+              "primitiveIndex": 0,
+              "attrs": [
+                "POSITION",
+                "NORMAL",
+                "COLOR_0"
+              ],
+              "verts": 406,
+              "tris": 620,
+              "morphTargets": 0,
+              "color0": {
+                "type": "VEC3",
+                "componentType": 5126,
+                "normalized": false,
+                "count": 406
+              },
+              "material": {
+                "name": "Olive irises",
+                "baseColorFactor": null,
+                "metallicFactor": 0,
+                "roughnessFactor": 0.3799999952316284
+              }
+            }
+          ]
+        },
+        {
+          "name": "Eye.R",
+          "tris": 620,
+          "min": [
+            0.03533,
+            1.28708,
+            0.12819
+          ],
+          "max": [
+            0.09565,
+            1.35513,
+            0.18746
+          ],
+          "center": [
+            0.06549,
+            1.32111,
+            0.15783
+          ],
+          "primitives": [
+            {
+              "primitiveIndex": 0,
+              "attrs": [
+                "POSITION",
+                "NORMAL",
+                "COLOR_0"
+              ],
+              "verts": 406,
+              "tris": 620,
+              "morphTargets": 0,
+              "color0": {
+                "type": "VEC3",
+                "componentType": 5126,
+                "normalized": false,
+                "count": 406
+              },
+              "material": {
+                "name": "Olive irises",
+                "baseColorFactor": null,
+                "metallicFactor": 0,
+                "roughnessFactor": 0.3799999952316284
+              }
+            }
+          ]
+        },
+        {
+          "name": "Naiwa_Body",
+          "tris": 10400,
+          "min": [
+            -0.4142,
+            0,
+            -0.3699
+          ],
+          "max": [
+            0.41416,
+            1.40053,
+            0.36951
+          ],
+          "center": [
+            -0.00002,
+            0.70026,
+            -0.0002
+          ],
+          "primitives": [
+            {
+              "primitiveIndex": 0,
+              "attrs": [
+                "POSITION",
+                "NORMAL",
+                "TEXCOORD_0",
+                "COLOR_0"
+              ],
+              "verts": 4814,
+              "tris": 9600,
+              "morphTargets": 0,
+              "color0": {
+                "type": "VEC3",
+                "componentType": 5126,
+                "normalized": false,
+                "count": 4814
+              },
+              "material": {
+                "name": "Naiwa golden skin",
+                "baseColorFactor": null,
+                "metallicFactor": 0,
+                "roughnessFactor": 0.6399999856948853
+              }
+            },
+            {
+              "primitiveIndex": 1,
+              "attrs": [
+                "POSITION",
+                "NORMAL",
+                "TEXCOORD_0",
+                "COLOR_0"
+              ],
+              "verts": 584,
+              "tris": 800,
+              "morphTargets": 0,
+              "color0": {
+                "type": "VEC3",
+                "componentType": 5126,
+                "normalized": false,
+                "count": 584
+              },
+              "material": {
+                "name": "Mouth cavity",
+                "baseColorFactor": [
+                  0.009721217676997185,
+                  0.002124688820913434,
+                  0.0015176349552348256,
+                  1
+                ],
+                "metallicFactor": 0,
+                "roughnessFactor": 0.8999999761581421
+              }
+            }
+          ]
+        },
+        {
+          "name": "Pupil.L",
+          "tris": 249,
+          "min": [
+            -0.10214,
+            1.30775,
+            0.16026
+          ],
+          "max": [
+            -0.07204,
+            1.34194,
+            0.18392
+          ],
+          "center": [
+            -0.08709,
+            1.32485,
+            0.17209
+          ],
+          "primitives": [
+            {
+              "primitiveIndex": 0,
+              "attrs": [
+                "POSITION",
+                "NORMAL"
+              ],
+              "verts": 172,
+              "tris": 249,
+              "morphTargets": 0,
+              "color0": null,
+              "material": {
+                "name": "Deep green pupils",
+                "baseColorFactor": [
+                  0.0009105809731408954,
+                  0.0027317428030073643,
+                  0.0009105809731408954,
+                  1
+                ],
+                "metallicFactor": 0,
+                "roughnessFactor": 0.3199999928474426
+              }
+            }
+          ]
+        },
+        {
+          "name": "Pupil.R",
+          "tris": 248,
+          "min": [
+            0.06205,
+            1.30775,
+            0.1601
+          ],
+          "max": [
+            0.09213,
+            1.34194,
+            0.18393
+          ],
+          "center": [
+            0.07709,
+            1.32485,
+            0.17202
+          ],
+          "primitives": [
+            {
+              "primitiveIndex": 0,
+              "attrs": [
+                "POSITION",
+                "NORMAL"
+              ],
+              "verts": 172,
+              "tris": 248,
+              "morphTargets": 0,
+              "color0": null,
+              "material": {
+                "name": "Deep green pupils",
+                "baseColorFactor": [
+                  0.0009105809731408954,
+                  0.0027317428030073643,
+                  0.0009105809731408954,
+                  1
+                ],
+                "metallicFactor": 0,
+                "roughnessFactor": 0.3199999928474426
+              }
+            }
+          ]
+        }
+      ]
+    },
+    "originalRootQuat_wxyz": [
+      0.904752,
+      0,
+      0,
+      -0.425939
+    ],
+    "appliedYawCorrectionDeg": 2.346,
+    "scaleFactor": 0.279075,
+    "translationOffset_blender": [
+      -0.0086,
+      0.01672,
+      -0.00516
+    ],
+    "blenderTris": {
+      "Naiwa_Body": {
+        "total": 10400,
+        "byMaterial": {
+          "Naiwa golden skin": 9600,
+          "Mouth cavity": 800
+        }
+      },
+      "Eye.L": {
+        "total": 620,
+        "byMaterial": {
+          "Olive irises": 620
+        }
+      },
+      "Eye.R": {
+        "total": 620,
+        "byMaterial": {
+          "Olive irises": 620
+        }
+      },
+      "Pupil.L": {
+        "total": 249,
+        "byMaterial": {
+          "Deep green pupils": 249
+        }
+      },
+      "Pupil.R": {
+        "total": 248,
+        "byMaterial": {
+          "Deep green pupils": 248
+        }
+      }
+    },
+    "eyeForwardCheck": {
+      "eyeL_center": [
+        -0.07692,
+        1.32092,
+        0.15881
+      ],
+      "eyeR_center": [
+        0.06549,
+        1.32111,
+        0.15783
+      ],
+      "pupilL_center": [
+        -0.08709,
+        1.32485,
+        0.17209
+      ],
+      "pupilR_center": [
+        0.07709,
+        1.32485,
+        0.17202
+      ],
+      "body_center": [
+        -0.00002,
+        0.70026,
+        -0.0002
+      ],
+      "eyeSymmetryErrorX": 0.01143,
+      "eyeLevelErrorZ": 0.00098,
+      "facingPlusZ": true
+    },
+    "headInfo": {
+      "eyeTopY": 1.3551,
+      "headTopY": 1.4005,
+      "headAnchorY": 1.3631,
+      "headAnchor": {
+        "x": -0.0077,
+        "y": 1.3631,
+        "z": 0.0539
+      },
+      "headCrownRadiusX": 0.1051,
+      "headCrownRadiusZ": 0.1146,
+      "crownSpanX": 0.2102,
+      "crownSpanZ": 0.2293,
+      "feetSpanX": [
+        -0.3044,
+        0.2863
+      ],
+      "feetSpanZ": [
+        -0.1314,
+        0.1071
+      ]
+    },
+    "fbxBytes": 405276
+  },
+  "santaHat": {
+    "file": "santa_hat.glb",
+    "bytes": 38608,
+    "copyright": null,
+    "generator": "Khronos glTF Blender I/O v5.3.43",
+    "totalTris": 1572,
+    "bounds": {
+      "min": [
+        -0.14631,
+        0,
+        -0.216
+      ],
+      "max": [
+        0.14829,
+        0.31979,
+        0.15508
+      ],
+      "size": [
+        0.29461,
+        0.31979,
+        0.37108
+      ]
+    },
+    "nodes": [
+      {
+        "name": "Santa_Hat",
+        "hasMesh": true,
+        "children": null,
+        "translation": null,
+        "rotation": null,
+        "scale": null
+      }
+    ],
+    "meshes": [
+      {
+        "name": "Santa_Hat",
+        "tris": 1572,
+        "min": [
+          -0.14631,
+          0,
+          -0.216
+        ],
+        "max": [
+          0.14829,
+          0.31979,
+          0.15508
+        ],
+        "center": [
+          0.00099,
+          0.15989,
+          -0.03046
+        ],
+        "primitives": [
+          {
+            "primitiveIndex": 0,
+            "attrs": [
+              "POSITION",
+              "NORMAL",
+              "TEXCOORD_0"
+            ],
+            "verts": 499,
+            "tris": 924,
+            "morphTargets": 0,
+            "color0": null,
+            "material": {
+              "name": "Santa_Fluffy_White",
+              "baseColorFactor": [
+                0.9399999976158142,
+                0.9300000071525574,
+                0.8999999761581421,
+                1
+              ],
+              "metallicFactor": 0,
+              "roughnessFactor": 0.9200000166893005
+            }
+          },
+          {
+            "primitiveIndex": 1,
+            "attrs": [
+              "POSITION",
+              "NORMAL",
+              "TEXCOORD_0"
+            ],
+            "verts": 337,
+            "tris": 648,
+            "morphTargets": 0,
+            "color0": null,
+            "material": {
+              "name": "Santa_Velvet_Red",
+              "baseColorFactor": [
+                0.5600000023841858,
+                0.014000000432133675,
+                0.017999999225139618,
+                1
+              ],
+              "metallicFactor": 0,
+              "roughnessFactor": 0.800000011920929
+            }
+          }
+        ]
+      }
+    ]
+  },
+  "naidanEgg": {
+    "report": {
+      "file": "naidan_egg.glb",
+      "bytes": 18608,
+      "copyright": null,
+      "generator": "Khronos glTF Blender I/O v5.3.43",
+      "totalTris": 564,
+      "bounds": {
+        "min": [
+          -0.15971,
+          -0.21,
+          -0.15971
+        ],
+        "max": [
+          0.15971,
+          0.21,
+          0.17519
+        ],
+        "size": [
+          0.31942,
+          0.42,
+          0.33491
+        ]
+      },
+      "nodes": [
+        {
+          "name": "Naidan_Egg",
+          "hasMesh": true,
+          "children": null,
+          "translation": null,
+          "rotation": null,
+          "scale": null
+        }
+      ],
+      "meshes": [
+        {
+          "name": "Naidan_Egg",
+          "tris": 564,
+          "min": [
+            -0.15971,
+            -0.21,
+            -0.15971
+          ],
+          "max": [
+            0.15971,
+            0.21,
+            0.17519
+          ],
+          "center": [
+            0,
+            0,
+            0.00774
+          ],
+          "primitives": [
+            {
+              "primitiveIndex": 0,
+              "attrs": [
+                "POSITION",
+                "NORMAL",
+                "TEXCOORD_0"
+              ],
+              "verts": 219,
+              "tris": 352,
+              "morphTargets": 0,
+              "color0": null,
+              "material": {
+                "name": "Naidan_Yellow",
+                "baseColorFactor": [
+                  0.949999988079071,
+                  0.699999988079071,
+                  0.09000000357627869,
+                  1
+                ],
+                "metallicFactor": 0,
+                "roughnessFactor": 0.44999998807907104
+              }
+            },
+            {
+              "primitiveIndex": 1,
+              "attrs": [
+                "POSITION",
+                "NORMAL",
+                "TEXCOORD_0"
+              ],
+              "verts": 126,
+              "tris": 160,
+              "morphTargets": 0,
+              "color0": null,
+              "material": {
+                "name": "Naidan_Eye_Black",
+                "baseColorFactor": [
+                  0.012000000104308128,
+                  0.012000000104308128,
+                  0.01600000075995922,
+                  1
+                ],
+                "metallicFactor": 0,
+                "roughnessFactor": 0.14000000059604645
+              }
+            },
+            {
+              "primitiveIndex": 2,
+              "attrs": [
+                "POSITION",
+                "NORMAL",
+                "TEXCOORD_0"
+              ],
+              "verts": 28,
+              "tris": 52,
+              "morphTargets": 0,
+              "color0": null,
+              "material": {
+                "name": "Naidan_Beak_Orange",
+                "baseColorFactor": [
+                  0.9599999785423279,
+                  0.4000000059604645,
+                  0.05999999865889549,
+                  1
+                ],
+                "metallicFactor": 0,
+                "roughnessFactor": 0.3799999952316284
+              }
+            }
+          ]
+        }
+      ]
+    },
+    "dimensions": {
+      "height": 0.42,
+      "widthX": 0.31942,
+      "depthZ": 0.33491,
+      "approxRadiusXZ": 0.1675,
+      "originCentered": true
+    }
+  }
+}
